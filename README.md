@@ -1,143 +1,67 @@
-# DOF Explorer 🤖⚙️
+# DOF Explorer 🤖
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Robotics](https://img.shields.io/badge/Robotics-Kinematics-blueviolet?style=for-the-badge)
-![Simulation](https://img.shields.io/badge/Interactive-Learning-success?style=for-the-badge)
+An interactive Python notebook for learning how different three-degree-of-freedom robot configurations move.
 
-## 🚀 Overview
+## Current version: DOF Explorer 2.0
 
-DOF Explorer is an interactive robotics learning tool designed to help users understand robot configurations, joint structures, and degrees of freedom (DOF).
+The latest notebook is **[DOF_Explorer_2.0.ipynb](DOF_Explorer_2.0.ipynb)**.
 
-The project visualizes how robotic systems move and demonstrates how independent joints contribute to a robot's overall motion capabilities.
+It provides interactive joint controls and a 3D visualization of three simplified robot models:
 
----
+| Configuration | Joint types | Model represented |
+|---|---|---|
+| RRR | 3 revolute | Planar three-link robot arm |
+| RPP | 1 revolute + 2 prismatic | Cylindrical-style robot |
+| PPP | 3 prismatic | Cartesian robot |
 
-## 🧠 Technologies Used
+## Features
 
-- Python
-- Mathematics
-- Robotics Fundamentals
-- RRR
-- PRR
-- PPR
-- Visualization Techniques
-  
+- Select an RRR, RPP or PPP configuration.
+- Change joint values using interactive sliders.
+- View the resulting robot configuration in a 3D coordinate plot.
+- Read the calculated end-effector X, Y and Z coordinates.
+- Explore the basic forward-kinematics idea behind each model.
 
----
+## Kinematics in this project
 
-## 📊 Features
+- **RRR:** Calculates the endpoint using cumulative revolute-joint angles and fixed link lengths.
+- **RPP:** Converts a base rotation, radial extension and vertical extension into Cartesian coordinates.
+- **PPP:** Represents independent translations along the X, Y and Z axes.
 
-- Robot configuration visualization
-- Degree of Freedom analysis
-- Joint movement exploration
-- Interactive learning environment
-- Kinematic concept demonstration
+These are simplified educational models. The dimensions and slider ranges are illustrative and are not calibrated to a physical robot. The project does not currently implement inverse kinematics, dynamics, path planning, ROS integration or hardware control.
 
----
+## Run in Google Colab
 
-## ⚡ Core Concepts Demonstrated
+1. Open [DOF_Explorer_2.0.ipynb](DOF_Explorer_2.0.ipynb) in GitHub.
+2. Select **Open in Colab**, or download the notebook and upload it to Google Colab.
+3. Run the cells from top to bottom.
+4. Use the dropdown and sliders to explore the robot configurations.
 
-| Concept | Purpose |
-|----------|----------|
-| Degree of Freedom (DOF) | Independent movement capability |
-| Robot Configuration | Arrangement of links and joints |
-| Kinematics | Motion analysis without forces |
-| Joint Systems | Enable robot movement |
-| Coordinate Systems | Position representation |
+## Requirements
 
----
+- Python 3
+- NumPy
+- Matplotlib
+- ipywidgets
+- Jupyter Notebook or Google Colab
 
-## 🚀 Getting Started
+Install dependencies if needed:
 
-### Requirements
-- Python 3.x
-- Jupyter Notebook, if using the notebook version
-- The Python libraries imported by the selected version
-
-### Run the Project
-1. Clone or download this repository.
-2. Install the required libraries.
-3. Open the main notebook in Jupyter Notebook or JupyterLab, or run the main Python script.
-4. Explore the supported robot configurations and observe how the joints contribute to the system's degrees of freedom.
-
-### 📸 Project Preview
-Screenshots of the working simulator and its supported configurations will be added here.
-
-### 🧪 Example Use Case
-Select a supported robot configuration, identify its joint types, and examine how the independent joint movements contribute to its degrees of freedom.
-
-### 📌 Current Scope
-DOF Explorer is an educational simulator for exploring robot configurations and fundamental kinematics concepts. Its calculations and visualizations are limited to the configurations and features implemented in the current version.
-
-### 🔮 Future Scope
-- Interactive joint controls
-- 3D robot visualization
-- Forward and inverse kinematics
-- Basic trajectory planning
-
-
-
----
-
-## 🤖 Example Exploration
-
-### Robotic Arm
-
-Base Rotation → 1 DOF
-
-Shoulder Joint → 1 DOF
-
-Elbow Joint → 1 DOF
-
-Wrist Joint → 1 DOF
-
-Total:
-
-```txt
-4 Degrees of Freedom
+```bash
+pip install numpy matplotlib ipywidgets
 ```
 
-The system visualizes how each independent joint contributes to the robot's overall movement capability.
+## Project background
 
----
+The first version of DOF Explorer started as a simple interactive 2D RRR robot-arm visualization. Later experiments introduced RRR, RPP and PPP configuration selection. Version 2.0 brings these configurations into a more consistent 3D coordinate-based learning interface.
 
-## 🌌 Why This Project Is Interesting
+## Future improvements
 
-Understanding DOF is one of the foundational concepts behind:
+- Add inverse-kinematics demonstrations.
+- Add clearer joint-axis and coordinate-frame visualizations.
+- Add more robot configurations after their kinematics are implemented and validated.
+- Add trajectory visualization.
 
-- Industrial Robots
-- Humanoid Robots
-- Robotic Arms
-- Autonomous Systems
-- Computer Animation
-- Motion Planning
+## Author
 
-A robot's capabilities are largely determined by the number and arrangement of its degrees of freedom.
-
----
-
-## 📘 Key Learnings
-
-- Robotics Fundamentals
-- Degrees of Freedom
-- Robot Kinematics
-- Coordinate Systems
-- Motion Representation
-- Mechanical System Design
-
----
-
-## 🔮 Future Improvements
-
-- 3D robot visualization
-- Inverse kinematics solver
-- Path planning simulation
-- Multi-robot configurations
-- Interactive GUI
-- Physics integration
-
----
-
-## 👩‍💻 Author
-
-Mithravinda
+Mithravinda U
